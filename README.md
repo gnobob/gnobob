@@ -77,7 +77,7 @@ I design and build hardware, firmware and software for real-world problems, from
 
 - **GitHub:** [github.com/gnobob](https://github.com/gnobob)
 - **LilloWeb:** [lilloweb.com](https://lilloweb.com)
-- **LinkedIn:** [AutoBIT on LinkedIn](https://www.linkedin.com/in/dominadorlillojr/)
+- **LinkedIn:** [LinkedIn](https://www.linkedin.com/in/dominadorlillojr/)
 - **Email:** [autobitofficial.ph@gmail.com](mailto:autobitofficial.ph@gmail.com)
 - **GRIDSONAR website:** _add link when confirmed_
 
