@@ -79,7 +79,7 @@ I design and build hardware, firmware and software for real-world problems, from
 - **LilloWeb:** [lilloweb.com](https://lilloweb.com)
 - **LinkedIn:** [LinkedIn](https://www.linkedin.com/in/dominadorlillojr/)
 - **Email:** [autobitofficial.ph@gmail.com](mailto:autobitofficial.ph@gmail.com)
-- **GRIDSONAR website:** _add link when confirmed_
+- **GRIDSONAR website:** [Classified]
 
 <div align="center">
 
